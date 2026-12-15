@@ -1,0 +1,35 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.blade.php';
+@source '../views/**/*.blade.php';
+
+@theme {
+    --font-sans: 'Inter', 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+    --color-brand-primary: #1E90FF;
+    --color-brand-primary-dark: #1677D9;
+    --color-brand-accent: #EB6081;
+    --color-brand-navy: #172B4D;
+    --color-brand-bg: #F7F9FC;
+}
+
+@layer base {
+    body {
+        background-color: #F7F9FC;
+        color: #172B4D;
+        font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    }
+}
+
+.tabular-nums {
+    font-variant-numeric: tabular-nums;
+}
+
+@media print {
+    .no-print {
+        display: none !important;
+    }
+    body {
+        background-color: #FFFFFF !important;
+    }
+}
